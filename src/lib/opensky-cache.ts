@@ -123,7 +123,7 @@ export async function fetchAircraftData(
   if (bounds) {
     url += `?lamin=${bounds.lamin}&lomin=${bounds.lomin}&lamax=${bounds.lamax}&lomax=${bounds.lomax}`;
   } else if (icaoCodes && icaoCodes.length > 0) {
-    url += `?icao24=${icaoCodes.join(',')}`;
+    url += `?icao24=${icaoCodes.join('&icao24=')}`;
   }
 
   try {
