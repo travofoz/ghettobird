@@ -4,7 +4,7 @@ Real-time tracking of Columbus Police Department helicopters with proximity aler
 
 ## Features
 
-- **Live Tracking**: Monitor all 6 CPD helicopters (N551CP, N552CP, N553CP, N556CP, N557CP, N559CP)
+- **Live Tracking**: Monitor all 6 CPD helicopters (N551CP, N552CP, N553CP, N554CP, N555CP, N556CP)
 - **Proximity Alerts**: Get notified when aircraft enter your radius (up to 30 miles)
 - **Flight Paths**: Track selected aircraft movements over time
 - **Map View**: Interactive map with aircraft positions
